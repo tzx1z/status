@@ -5,19 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-klienty-5222",
     "status": "up",
-    "uptime": "99.95%",
-    "uptimeDay": "99.01%",
-    "uptimeWeek": "99.71%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.95%",
+    "uptime": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
     "time": 379,
-    "timeDay": 374,
+    "timeDay": 387,
     "timeWeek": 378,
     "timeMonth": 378,
     "timeYear": 379,
     "dailyMinutesDown": {
-      "2026-11-27": 15,
-      "2026-11-29": 14
+      "2026-11-27": 15
     }
   },
   {
@@ -26,19 +25,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-federacziya-5269",
     "status": "up",
-    "uptime": "99.98%",
-    "uptimeDay": "99.13%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.98%",
-    "time": 317,
-    "timeDay": 319,
-    "timeWeek": 336,
-    "timeMonth": 318,
-    "timeYear": 317,
-    "dailyMinutesDown": {
-      "2026-11-29": 13
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 318,
+    "timeDay": 331,
+    "timeWeek": 335,
+    "timeMonth": 319,
+    "timeYear": 318,
+    "dailyMinutesDown": {}
   },
   {
     "name": "XMPP WebSocket",
@@ -46,19 +43,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/xmpp.inkov.dev.ico",
     "slug": "xmpp-web-socket",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.46%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 732,
-    "timeDay": 720,
-    "timeWeek": 757,
+    "timeDay": 740,
+    "timeWeek": 752,
     "timeMonth": 733,
     "timeYear": 732,
-    "dailyMinutesDown": {
-      "2026-11-29": 8
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "XMPP клиенты TLS (443)",
@@ -66,18 +61,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-klienty-tls-443",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 158,
-    "timeDay": 158,
-    "timeWeek": 169,
+    "timeDay": 165,
+    "timeWeek": 168,
     "timeMonth": 159,
     "timeYear": 158,
-    "dailyMinutesDown": {
-      "2026-11-29": 4
-    }
+    "dailyMinutesDown": {}
   }
 ]
