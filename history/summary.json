@@ -4,14 +4,14 @@
     "url": "xmpp.inkov.dev",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-klienty-5222",
-    "status": "down",
+    "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "95.09%",
-    "uptimeWeek": "96.34%",
-    "uptimeMonth": "98.18%",
+    "uptimeDay": "96.73%",
+    "uptimeWeek": "96.86%",
+    "uptimeMonth": "98.17%",
     "uptimeYear": "99.09%",
     "time": 392,
-    "timeDay": 682,
+    "timeDay": 564,
     "timeWeek": 428,
     "timeMonth": 405,
     "timeYear": 392,
@@ -32,7 +32,7 @@
       "2026-12-18": 16,
       "2026-12-19": 16,
       "2026-12-21": 34,
-      "2026-12-22": 71
+      "2026-12-22": 76
     }
   },
   {
@@ -40,15 +40,15 @@
     "url": "xmpp.inkov.dev",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-federacziya-5269",
-    "status": "down",
+    "status": "up",
     "uptime": "99.67%",
-    "uptimeDay": "95.33%",
-    "uptimeWeek": "98.46%",
-    "uptimeMonth": "99.35%",
+    "uptimeDay": "97.02%",
+    "uptimeWeek": "98.42%",
+    "uptimeMonth": "99.34%",
     "uptimeYear": "99.67%",
     "time": 335,
-    "timeDay": 587,
-    "timeWeek": 379,
+    "timeDay": 471,
+    "timeWeek": 378,
     "timeMonth": 357,
     "timeYear": 335,
     "dailyMinutesDown": {
@@ -58,7 +58,7 @@
       "2026-12-16": 51,
       "2026-12-17": 5,
       "2026-12-21": 31,
-      "2026-12-22": 67
+      "2026-12-22": 72
     }
   },
   {
@@ -66,15 +66,15 @@
     "url": "https://xmpp.inkov.dev/xmpp-websocket",
     "icon": "https://icons.duckduckgo.com/ip3/xmpp.inkov.dev.ico",
     "slug": "xmpp-web-socket",
-    "status": "down",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "98.16%",
-    "uptimeWeek": "99.52%",
-    "uptimeMonth": "99.77%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "99.50%",
+    "uptimeMonth": "99.76%",
     "uptimeYear": "99.88%",
     "time": 747,
-    "timeDay": 723,
-    "timeWeek": 732,
+    "timeDay": 724,
+    "timeWeek": 731,
     "timeMonth": 766,
     "timeYear": 747,
     "dailyMinutesDown": {
@@ -82,7 +82,7 @@
       "2026-12-14": 31,
       "2026-12-17": 5,
       "2026-12-16": 16,
-      "2026-12-22": 27
+      "2026-12-22": 30
     }
   },
   {
@@ -97,8 +97,8 @@
     "uptimeMonth": "99.87%",
     "uptimeYear": "99.93%",
     "time": 165,
-    "timeDay": 160,
-    "timeWeek": 165,
+    "timeDay": 162,
+    "timeWeek": 164,
     "timeMonth": 175,
     "timeYear": 165,
     "dailyMinutesDown": {
