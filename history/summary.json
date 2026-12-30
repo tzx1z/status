@@ -12,7 +12,7 @@
     "uptimeYear": "98.63%",
     "time": 394,
     "timeDay": 363,
-    "timeWeek": 408,
+    "timeWeek": 403,
     "timeMonth": 413,
     "timeYear": 394,
     "dailyMinutesDown": {
@@ -48,11 +48,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-federacziya-5269",
     "status": "up",
-    "uptime": "99.12%",
-    "uptimeDay": "85.42%",
-    "uptimeWeek": "94.31%",
-    "uptimeMonth": "98.03%",
-    "uptimeYear": "99.12%",
+    "uptime": "99.13%",
+    "uptimeDay": "86.44%",
+    "uptimeWeek": "94.46%",
+    "uptimeMonth": "98.07%",
+    "uptimeYear": "99.13%",
     "time": 338,
     "timeDay": 326,
     "timeWeek": 354,
@@ -70,8 +70,7 @@
       "2026-12-26": 83,
       "2026-12-27": 249,
       "2026-12-28": 16,
-      "2026-12-29": 196,
-      "2026-12-30": 15
+      "2026-12-29": 196
     }
   },
   {
@@ -80,11 +79,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/xmpp.inkov.dev.ico",
     "slug": "xmpp-web-socket",
     "status": "up",
-    "uptime": "99.63%",
-    "uptimeDay": "98.10%",
-    "uptimeWeek": "97.48%",
-    "uptimeMonth": "99.18%",
-    "uptimeYear": "99.63%",
+    "uptime": "99.64%",
+    "uptimeDay": "98.78%",
+    "uptimeWeek": "97.58%",
+    "uptimeMonth": "99.21%",
+    "uptimeYear": "99.64%",
     "time": 746,
     "timeDay": 722,
     "timeWeek": 736,
@@ -98,8 +97,7 @@
       "2026-12-22": 30,
       "2026-12-26": 16,
       "2026-12-27": 211,
-      "2026-12-29": 18,
-      "2026-12-30": 10
+      "2026-12-29": 18
     }
   },
   {
@@ -108,11 +106,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-klienty-tls-443",
     "status": "up",
-    "uptime": "99.93%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "99.93%",
+    "uptime": "99.94%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.94%",
     "time": 165,
     "timeDay": 160,
     "timeWeek": 161,
@@ -122,8 +120,7 @@
       "2026-12-04": 17,
       "2026-12-14": 23,
       "2026-12-17": 5,
-      "2026-12-16": 12,
-      "2026-12-30": 6
+      "2026-12-16": 12
     }
   }
 ]
