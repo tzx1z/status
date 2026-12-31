@@ -1,7 +1,7 @@
 url: https://xmpp.inkov.dev/xmpp-websocket
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-31T17:29:23.989Z
+status: up
+code: 200
+responseTime: 570
+lastUpdated: 2026-12-31T17:39:58.712Z
 startTime: 2026-10-23T06:01:20.753Z
 generator: Upptime <https://github.com/upptime/upptime>
