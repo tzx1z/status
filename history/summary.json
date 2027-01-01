@@ -4,19 +4,19 @@
     "url": "xmpp.inkov.dev",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-klienty-5222",
-    "status": "up",
+    "status": "down",
     "uptime": "98.20%",
-    "uptimeDay": "77.67%",
-    "uptimeWeek": "89.19%",
-    "uptimeMonth": "95.86%",
+    "uptimeDay": "76.92%",
+    "uptimeWeek": "89.08%",
+    "uptimeMonth": "95.87%",
     "uptimeYear": "98.20%",
     "time": 393,
-    "timeDay": 357,
-    "timeWeek": 372,
+    "timeDay": 356,
+    "timeWeek": 371,
     "timeMonth": 412,
     "timeYear": 393,
     "dailyMinutesDown": {
-      "2026-12-04": 60,
+      "2026-12-04": 45,
       "2026-12-07": 48,
       "2026-12-08": 47,
       "2026-12-09": 16,
@@ -39,7 +39,7 @@
       "2026-12-29": 226,
       "2026-12-30": 316,
       "2026-12-31": 306,
-      "2027-01-01": 18
+      "2027-01-01": 29
     }
   },
   {
@@ -47,14 +47,14 @@
     "url": "xmpp.inkov.dev",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-federacziya-5269",
-    "status": "up",
-    "uptime": "98.73%",
-    "uptimeDay": "85.77%",
-    "uptimeWeek": "90.20%",
-    "uptimeMonth": "97.09%",
-    "uptimeYear": "98.73%",
+    "status": "down",
+    "uptime": "98.72%",
+    "uptimeDay": "85.04%",
+    "uptimeWeek": "90.10%",
+    "uptimeMonth": "97.06%",
+    "uptimeYear": "98.72%",
     "time": 337,
-    "timeDay": 309,
+    "timeDay": 308,
     "timeWeek": 324,
     "timeMonth": 362,
     "timeYear": 337,
@@ -73,7 +73,7 @@
       "2026-12-29": 196,
       "2026-12-30": 223,
       "2026-12-31": 186,
-      "2027-01-01": 18
+      "2027-01-01": 29
     }
   },
   {
@@ -81,14 +81,14 @@
     "url": "https://xmpp.inkov.dev/xmpp-websocket",
     "icon": "https://icons.duckduckgo.com/ip3/xmpp.inkov.dev.ico",
     "slug": "xmpp-web-socket",
-    "status": "up",
-    "uptime": "99.50%",
-    "uptimeDay": "93.49%",
-    "uptimeWeek": "96.05%",
-    "uptimeMonth": "98.86%",
-    "uptimeYear": "99.50%",
+    "status": "down",
+    "uptime": "99.49%",
+    "uptimeDay": "93.00%",
+    "uptimeWeek": "95.98%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.49%",
     "time": 745,
-    "timeDay": 708,
+    "timeDay": 705,
     "timeWeek": 740,
     "timeMonth": 762,
     "timeYear": 745,
@@ -103,7 +103,7 @@
       "2026-12-29": 18,
       "2026-12-30": 60,
       "2026-12-31": 76,
-      "2027-01-01": 18
+      "2027-01-01": 25
     }
   },
   {
@@ -111,11 +111,11 @@
     "url": "xmpp.inkov.dev",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "xmpp-klienty-tls-443",
-    "status": "up",
+    "status": "down",
     "uptime": "99.81%",
-    "uptimeDay": "94.62%",
-    "uptimeWeek": "98.72%",
-    "uptimeMonth": "99.57%",
+    "uptimeDay": "94.32%",
+    "uptimeWeek": "98.68%",
+    "uptimeMonth": "99.56%",
     "uptimeYear": "99.81%",
     "time": 165,
     "timeDay": 158,
@@ -129,7 +129,7 @@
       "2026-12-16": 12,
       "2026-12-30": 51,
       "2026-12-31": 59,
-      "2027-01-01": 18
+      "2027-01-01": 22
     }
   }
 ]
